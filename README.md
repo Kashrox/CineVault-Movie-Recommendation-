@@ -147,7 +147,7 @@ Exploratory Data Analysis was conducted to understand rating distributions, user
 | Average rating | 3.50 |
 | Median rating | 3.50 |
 | Most frequent rating | 4.0 |
-| Ratings of 3 stars or higher | Approximately 80.1% |
+| Ratings of 3 stars or higher | Approximately 81.1% |
 | Average ratings per user | 165.3 |
 | Median ratings per user | 70.5 |
 | Minimum ratings by a user | 20 |
