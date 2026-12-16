@@ -4,6 +4,8 @@ CineVault – An interactive movie recommendation system built with Python and m
 
 ### Turning Movie Ratings into Smarter Movie Discovery
 
+**🔗 Live app: [cinevault-podvega.streamlit.app](https://cinevault-podvega.streamlit.app/)**
+
 **10Alytics Data Science & Machine Learning Capstone Project**  
 **Team:** Pod Vega  
 **Domain:** Media & Entertainment – Streaming Platforms  
@@ -481,7 +483,7 @@ After correcting the authentication and restarting Streamlit, the TMDB poster in
 | Requests | TMDB API requests |
 | TMDB API | Movie metadata and poster images |
 | GitHub | Version control and project repository |
-| Streamlit Community Cloud | Planned public application deployment |
+| Streamlit Community Cloud | Public application deployment |
 
 ## 12. Project Structure
 
@@ -590,11 +592,11 @@ The application should open in your browser at:
 
 ## 14. Streamlit Community Cloud Deployment
 
-The application has been developed and tested locally.
+The application is deployed on Streamlit Community Cloud and is publicly available at:
 
-The next deployment milestone is Streamlit Community Cloud.
+**https://cinevault-podvega.streamlit.app/**
 
-Planned deployment steps:
+Deployment steps followed:
 
 1. Finalise the GitHub repository.
 2. Verify all required application, model and data files.
@@ -607,7 +609,7 @@ Planned deployment steps:
 9. Test movie search and recommendation functionality online.
 10. Confirm that TMDB posters load successfully.
 
-**Deployment status:** Local application and TMDB poster integration are working. Public Streamlit Community Cloud deployment remains pending.
+**Deployment status:** Deployed. Movie search, recommendations and TMDB posters work in the live app.
 
 ## 15. Limitations
 
@@ -618,7 +620,6 @@ The project has several limitations:
 - User activity varies significantly, creating sparsity challenges.
 - Some movies have limited rating information.
 - The live item-to-item recommendation workflow is not identical to the offline user-level evaluation.
-- Public cloud deployment and online testing are not yet complete.
 
 ## 16. Future Improvements
 
@@ -630,7 +631,6 @@ Potential areas for further development include:
 4. Exploring additional model evaluation approaches.
 5. Improving personalisation.
 6. Expanding the user interface and movie discovery experience.
-7. Completing cloud deployment and online testing.
 
 ## 17. Key Project Outcomes
 
@@ -646,7 +646,7 @@ The project involved:
 - Interactive application development.
 - API integration.
 - Continuous testing and debugging.
-- Preparation for cloud deployment.
+- Public deployment on Streamlit Community Cloud.
 
 The offline evaluation identified collaborative filtering as the strongest-performing approach among the three models.
 
