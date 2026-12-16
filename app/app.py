@@ -124,7 +124,7 @@ def display_title(title):
     )
 
     match = re.match(
-        r"^(.),\s(the|a|an)$",
+        r"^(.*),\s*(the|a|an)$",
         title,
         flags=re.IGNORECASE
     )
@@ -260,6 +260,17 @@ st.markdown(
     .stButton button:hover {
         background: #9A75ED;
         color: white;
+    }
+
+    [data-testid="stAlert"],
+    [data-testid="stAlertContainer"] {
+        background-color: #14532D !important;
+        border-radius: 10px;
+    }
+
+    [data-testid="stAlert"] p,
+    [data-testid="stAlertContainer"] p {
+        color: #DCFCE7 !important;
     }
 
     </style>
